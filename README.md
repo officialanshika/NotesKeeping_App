@@ -1,16 +1,22 @@
 # notesapp
+🚀 Flutter Project Showcase | Notes App
 
-A new Flutter project.
+I recently built an offline Notes Application using Flutter and SQLite as part of my hands-on learning journey in mobile app development.
 
-## Getting Started
+📌 What this app includes:
 
-This project is a starting point for a Flutter application.
+       • Complete CRUD functionality (create, read, update, delete notes).
 
-A few resources to get you started if this is your first Flutter project:
+       • Offline data storage using SQLite for better reliability.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+       • A responsive and clean UI designed with Material Design principles.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+       • Focus on smooth and user-friendly interaction.
+
+📌 I’d love to hear your feedback or suggestions...!!
+
+# App Preview
+
+https://github.com/user-attachments/assets/f1d4cfc8-9305-4d5e-8b94-e41ec4db813a
+
+
